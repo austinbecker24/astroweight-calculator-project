@@ -1,0 +1,50 @@
+/* Import a Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+body {
+  font-family: 'Orbitron', sans-serif;
+  background: url('https://www.stockvault.net/data/2019/07/31/267898/preview16.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center
+  color: #c5c6c7;
+  text-align: center;
+  padding: 40px;
+}
+
+h1 {
+  color: #169088  ;
+  margin-bottom: 20px;
+}
+
+input, select, button {
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+input, select {
+  background-color: #545b62;
+  color: #0b0c10;
+}
+
+button {
+  background-color: #45a29e;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #169088;
+  color: #0b0c10;
+}
+
+#output {
+  margin-top: 30px;
+  font-size: 1.2rem;
+  color: #d55353;
+}

@@ -2,14 +2,25 @@
 <html>
 
 <head>
+  <link rel="stylesheet" href="style.css">
   <meta charset="utf-8">
   <title>Astro Weight Calculator</title>
 </head>
 
 <body>
   <!-- Write your markup here  -->
+<input id="user-weight" type="text" placeholder="Weight (lbs)" />
 
-  <script src="main.js" charset="utf-8"></script>
+<button id="calculate-button" type="button">Calculate</button>
+
+<h1>Select a Celestial Object:</h1>
+    <!-- The HTML dropdown element -->
+    <select name="planets" id="planets">
+        <!-- Options will be inserted here by JavaScript -->
+    </select>
+
+<p id="output"></p>
+<script src="main.js" charset="utf-8"></script>
 </body>
 
 </html>
